@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{Fr as t,hn as n,pn as r}from"./workspace-BfGEYBuT.js";import{T as i}from"./dashboard-YOdtWhC2.js";var a=e(t(),1);function o(){let{profile:e}=n(),{currentOrganization:t}=r();return(0,a.useMemo)(()=>i(e,t),[e,t])}export{o as t};
