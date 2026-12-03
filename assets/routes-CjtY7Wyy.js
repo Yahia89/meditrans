@@ -1,0 +1,1 @@
+import{t as e}from"./workspace-Cjbu9B0v.js";var t=e;export{t as component};
