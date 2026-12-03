@@ -1,0 +1,1 @@
+import{t as e}from"./workspace-KG--y8Px.js";var t=e;export{t as component};
